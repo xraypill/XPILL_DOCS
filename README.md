@@ -234,7 +234,7 @@ XPILL supports **multiple launchpads**, not just Pump.fun.
 No — while Pump.fun is the core, XPILL supports **other launchpads** (pump/bonk/heaven/bags/boop) too.
 
 **Where do I set my filters?**  
-In the bot: **t.me/xpill_bot** → create queries, save them, and receive alerts.
+In the bot: **https://t.me/xpill_bot** → create queries, save them, and receive alerts.
 
 **Do I need to hold $XPILL to use everything?**  
 All utilities are free during the first days. After that, access will be limited to holders of at least **0.2% supply (2M XPILL)**.  
