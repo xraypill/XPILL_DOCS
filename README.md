@@ -175,6 +175,7 @@ Designed to catch explosive narrative runners **before bonding**.
 
 #### New Bonds
 Real‑time posts for tokens that just **bonded**. A good starting stream for broad discovery.
+https://t.me/NewBonded
 
 #### Alive (Still Alive)
 Highlights tokens that **survived initial launch** and didn’t fully drop.  
